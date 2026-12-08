@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Cozy Shop</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Cozy Shop</h1>
+        <p>Your Cozy Coffee Corner</p>
+    </header>
+<nav>
+    <a href="/">Home</a>
+    <a href="/menu.html">Menu</a>
+    <a href="/waitinglist.html">Waiting List</a>
+    <a href="/AboutUs.html">About Us</a>
+    <a href="/contactUs.html">Contact Us</a>
+</nav>
+
+    <main>
+        <h2 class="page-title">Our Menu</h2>
+        <p>Find your favorite drink and make it your own!</p>
+
+        <section>
+            <h2>Hot Coffee</h2>
+
+            <article class="menu-card">
+                <h3>Espresso</h3>
+                <img src="/media/Espresso.jpg" alt="Hot espresso coffee" width="200">
+                <p>Rich and bold espresso.</p>
+                <p>12 SAR</p>
+
+                <form>
+                    <fieldset>
+                        <legend>Cup Type</legend>
+
+                        <label>
+                            <input type="radio" name="cup" value="paper" required>
+                            Paper
+                        </label>
+
+                        <label>
+                            <input type="radio" name="cup" value="ceramic">
+                            Ceramic
+                        </label>
+                    </fieldset>
+
+                    <label for="espresso-qty">Quantity</label>
+                    <input type="number" id="espresso-qty" name="quantity"
+                           min="1" max="10" value="1" required>
+
+                    <button class="primary-button" type="submit">Add to Order</button>
+                </form>
+            </article>
+
+            <article class="menu-card">
+                <h3>Cappuccino</h3>
+                <img src="/media/Cappuccino.jpg" alt="Hot cappuccino" width="200">
+                <p>Espresso with steamed milk and soft foam.</p>
+                <p>18 SAR</p>
+
+                <form>
+                    <fieldset>
+                        <legend>Milk Type</legend>
+
+                        <label>
+                            <input type="radio" name="milk" value="regular" required>
+                            Regular
+                        </label>
+
+                        <label>
+                            <input type="radio" name="milk" value="skimmed">
+                            Skimmed
+                        </label>
+
+                        <label>
+                            <input type="radio" name="milk" value="coconut">
+                            Coconut
+                        </label>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Cup Type</legend>
+
+                        <label>
+                            <input type="radio" name="cup" value="paper" required>
+                            Paper
+                        </label>
+
+                        <label>
+                            <input type="radio" name="cup" value="ceramic">
+                            Ceramic
+                        </label>
+                    </fieldset>
+
+                    <label for="cappuccino-qty">Quantity</label>
+                    <input type="number" id="cappuccino-qty" name="quantity"
+                           min="1" max="10" value="1" required>
+
+                    <button class="primary-button" type="submit">Add to Order</button>
+                </form>
+            </article>
+
+            <article class="menu-card">
+                <h3>Spanish Latte</h3>
+                <img src="/media/Spanish.jpg" alt="Spanish latte" width="200">
+                <p>Espresso with creamy milk and sweetness.</p>
+                <p>20 SAR</p>
+
+                <form>
+                    <fieldset>
+                        <legend>Milk Type</legend>
+
+                        <label>
+                            <input type="radio" name="milk" value="regular" required>
+                            Regular
+                        </label>
+
+                        <label>
+                            <input type="radio" name="milk" value="skimmed">
+                            Skimmed
+                        </label>
+
+                        <label>
+                            <input type="radio" name="milk" value="coconut">
+                            Coconut
+                        </label>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Cup Type</legend>
+
+                        <label>
+                            <input type="radio" name="cup" value="paper" required>
+                            Paper
+                        </label>
+
+                        <label>
+                            <input type="radio" name="cup" value="ceramic">
+                            Ceramic
+                        </label>
+                    </fieldset>
+
+                    <label for="spanish-qty">Quantity</label>
+                    <input type="number" id="spanish-qty" name="quantity"
+                           min="1" max="10" value="1" required>
+
+                    <button class="primary-button" type="submit">Add to Order</button>
+                </form>
+            </article>
+
+            <article class="menu-card">
+                <h3>Pumpkin Spice Latte</h3>
+                <img src="/media/PSL.jpg" alt="Pumpkin spice latte" width="200">
+                <p>Espresso with steamed milk, pumpkin spice, and cinnamon.</p>
+                <p>23 SAR</p>
+
+                <form>
+                    <fieldset>
+                        <legend>Milk Type</legend>
+
+                        <label>
+                            <input type="radio" name="milk" value="regular" required>
+                            Regular
+                        </label>
+
+                        <label>
+                            <input type="radio" name="milk" value="skimmed">
+                            Skimmed
+                        </label>
+
+                        <label>
+                            <input type="radio" name="milk" value="coconut">
+                            Coconut
+                        </label>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Cup Type</legend>
+
+                        <label>
+                            <input type="radio" name="cup" value="paper" required>
+                            Paper
+                        </label>
+
+                        <label>
+                            <input type="radio" name="cup" value="ceramic">
+                            Ceramic
+                        </label>
+                    </fieldset>
+
+                    <label for="pumpkin-qty">Quantity</label>
+                    <input type="number" id="pumpkin-qty" name="quantity"
+                           min="1" max="10" value="1" required>
+
+                    <button class="primary-button" type="submit">Add to Order</button>
+                </form>
+            </article>
+        </section>
+
+        <section>
+            <h2>Iced Drinks</h2>
+
+            <article class="menu-card">
+                <h3>Iced Americano</h3>
+                <img src="/media/Iced_Americano.jpg" alt="Iced americano" width="200">
+                <p>Espresso with cold water and ice.</p>
+                <p>16 SAR</p>
+
+                <form>
+                    <label for="americano-qty">Quantity</label>
+                    <input type="number" id="americano-qty" name="quantity"
+                           min="1" max="10" value="1" required>
+
+                    <button class="primary-button" type="submit">Add to Order</button>
+                </form>
+            </article>
+
+            <article class="menu-card">
+                <h3>Iced Matcha Latte</h3>
+                <img src="/media/match.jpg" alt="Iced matcha latte" width="200">
+                <p>Smooth matcha with chilled milk and ice.</p>
+                <p>22 SAR</p>
+
+                <form>
+                    <fieldset>
+                        <legend>Milk Type</legend>
+
+                        <label>
+                            <input type="radio" name="milk" value="regular" required>
+                            Regular
+                        </label>
+
+                        <label>
+                            <input type="radio" name="milk" value="skimmed">
+                            Skimmed
+                        </label>
+
+                        <label>
+                            <input type="radio" name="milk" value="coconut">
+                            Coconut
+                        </label>
+                    </fieldset>
+
+                    <label for="matcha-qty">Quantity</label>
+                    <input type="number" id="matcha-qty" name="quantity"
+                           min="1" max="10" value="1" required>
+
+                    <button class="primary-button" type="submit">Add to Order</button>
+                </form>
+            </article>
+        </section>
+
+        <section>
+            <h2>Desserts &amp; Pastries</h2>
+
+            <article class="menu-card">
+                <h3>Chocolate Brownie</h3>
+                <img src="/media/bro.jpg" alt="Chocolate brownie" width="200">
+                <p>Rich and soft chocolate brownie.</p>
+                <p>16 SAR</p>
+
+                <form>
+                    <label for="brownie-qty">Quantity</label>
+                    <input type="number" id="brownie-qty" name="quantity"
+                           min="1" max="10" value="1" required>
+
+                    <button class="primary-button" type="submit">Add to Order</button>
+                </form>
+            </article>
+
+            <article class="menu-card">
+                <h3>Classic Cheesecake</h3>
+                <img src="/media/Che.jpg" alt="Classic cheesecake" width="200">
+                <p>Creamy cheesecake with a biscuit base.</p>
+                <p>23 SAR</p>
+
+                <form>
+                    <label for="cheesecake-qty">Quantity</label>
+                    <input type="number" id="cheesecake-qty" name="quantity"
+                           min="1" max="10" value="1" required>
+
+                    <button class="primary-button" type="submit">Add to Order</button>
+                </form>
+            </article>
+        </section>
+
+        <section>
+            <h2>Planning to Visit?</h2>
+            <p>Join our waiting list and enjoy your favorite coffee at Cozy Shop.</p>
+
+
+
+        <a class="primary-button" href="waitinglist.html">
+             Join the Waiting List
+           </a>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Cozy Shop. All rights reserved.</p>
+    </footer>
+    <section class="order-checkout" aria-labelledby="checkout-title">
+        <h2 id="checkout-title">Complete Your Order</h2>
+        <p>Items added above will be saved as one order.</p>
+        <form id="order-form" novalidate>
+            <div class="form-group">
+                <label for="order-name">Full Name</label>
+                <input id="order-name" name="customer_name" type="text" minlength="2" maxlength="80" autocomplete="name" required>
+            </div>
+            <div class="form-group">
+                <label for="order-phone">Mobile Number</label>
+                <input id="order-phone" name="phone" type="tel" pattern="05[0-9]{8}" maxlength="10" placeholder="05XXXXXXXX" autocomplete="tel" required>
+            </div>
+            <div id="cart-summary" aria-live="polite">Your order is empty.</div>
+            <button class="primary-button" type="submit">Submit Order</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+    </section>
+    <script src="/js/site.js" defer></script>
+</body>
+</html>

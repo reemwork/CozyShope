@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waiting List | Cozy Shop</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Cozy Shop</h1>
+        <p>Your Cozy Coffee Corner</p>
+    </header>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/menu.html">Menu</a>
+        <a href="/waitinglist.html">Waiting List</a>
+        <a href="/AboutUs.html">About Us</a>
+        <a href="/contactUs.html">Contact Us</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2 class="page-title">Join Our Waiting List</h2>
+            <p>
+                Join our waiting list and we will contact
+                you when a table is available.
+            </p>
+
+            <form id="waiting-form" novalidate>
+                <div class="form-group">
+                    <label for="customer-name">Full Name:</label>
+                    <input type="text" id="customer-name"
+                           name="customer_name" maxlength="80" minlength="2" autocomplete="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone"
+                           pattern="05[0-9]{8}"
+                           placeholder="05XXXXXXXX" maxlength="10" autocomplete="tel" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="guests">Number of Guests:</label>
+                    <input type="number" id="guests" name="guests"
+                           min="1" max="20" value="1" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="preferred-time">Preferred Time:</label>
+                    <input type="time" id="preferred-time"
+                           name="preferred_time" required>
+                </div>
+
+                <button type="submit" class="primary-button">
+                    Join Waiting List
+                </button>
+                <p class="form-status" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Cozy Shop. All rights reserved.</p>
+    </footer>
+    <script src="/js/site.js" defer></script>
+</body>
+</html>

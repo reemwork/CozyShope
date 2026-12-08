@@ -1,0 +1,17 @@
+{
+  "name": "cozy-shop-phase-2",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Cozy Shop web project with Express and MySQL",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "check": "node --check backend/server.js && node --check js/site.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.12.0"
+  }
+}
